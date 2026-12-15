@@ -176,7 +176,21 @@ The emulator only implements the instructions TinyTUI needs plus the common ones
 To rebuild the page after changing the emulator: `cd navi && python3 mk.py`, then paste the output into the `/navi` string in `M.java`. If the Python package `zopfli` is installed it is used for smaller output, otherwise plain zlib.
  
 ---
- 
+
+## About / Disclaimer
+
+**Nexus is a fan-made homage to *Serial Experiments Lain* (1998).**
+
+The `/wired` page, "Copland OS", Lain's chat ，navi and the other hidden things are inspired by that anime and its story. They try to feel like a simulation of the Wired, the story's world where the network and reality blur together.
+
+**Everything is fiction and made only for fun.**
+- No real server, computer or person is attacked or accessed.
+- The simulated Linux shell and the 8086 emulator in `/navi` are toys. They only exist inside the browser page.
+
+This is an unofficial fan project. It is not affiliated with, endorsed by, or connected to the creators, studios or rights holders of *Serial Experiments Lain*. All names, characters and related material belong to their respective owners. Pictures, songs and AI replies are loaded from third-party services and belong to them.
+
+---
+
 ## Compatibility
  
 The short version (full list with devices in the release note:
@@ -239,7 +253,9 @@ Nexus/
 - `configChanges` does not include `uiMode`, `density`, `fontScale` or `locale`. Changing dark mode, font size or display size can restart the activity and you lose your tabs.
 - Raising `targetSdk` needs: edge-to-edge insets handling (35+), `OnBackPressedCallback` instead of `onBackPressed` (36), a runtime notification permission (33+).
 - Not covered by tests. Pull requests that add device reports are very welcome.
- 
+
+---
+
 ## License
 
 Nexus is open source under the [MIT License](LICENSE).
