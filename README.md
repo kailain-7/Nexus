@@ -240,3 +240,8 @@ Nexus/
 - Raising `targetSdk` needs: edge-to-edge insets handling (35+), `OnBackPressedCallback` instead of `onBackPressed` (36), a runtime notification permission (33+).
 - Not covered by tests. Pull requests that add device reports are very welcome.
  
+## License
+
+Nexus is open source under the [MIT License](LICENSE).
+
+You are welcome to fork it, copy it, change it and build your own version, for free, including for your own projects. The only thing I ask is to keep the copyright notice and the license text with your copy. If you make something cool from it, I would love to see it!
