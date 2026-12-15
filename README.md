@@ -12,7 +12,7 @@ It is controlled by `/commands` typed in the address bar, it keeps no history, a
 | Permissions | `INTERNET` only |
 | Built for | low storage, low RAM, low data |
  
-> **Heads up:** there is something hidden in here. Open `/wired` and look around. See [Easter eggs](#-easter-eggs) when you are ready, or when you are stuck.
+> **there are hidden easter eggs for fun and this add more size to the browser**
  
 ---
  
@@ -136,7 +136,7 @@ There is one more thing she will not list. Think about the command every Linux u
 If a `/wired` tab is open and you leave it, Lain notices.
  
 <details>
-<summary><b>Answer</b></summary>
+<summary><b>note</b></summary>
  
 make sure /n is on and it must take a long time around 1 hour
  
@@ -147,7 +147,7 @@ make sure /n is on and it must take a long time around 1 hour
 In `/wired`, type `chess`. You play **black** against Stockfish (about 2 seconds per move). Stockfish is loaded from the internet the first time. Winning gets a reaction.
  
 <details>
-<summary><b>Answer</b></summary>
+<summary><b>note</b></summary>
  
 no hat but i meant that unless magnus carlsen want to beat our little lain
  
