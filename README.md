@@ -29,8 +29,7 @@ sha256sum MiniBrowser-Nexus-2_11.apk
 ```
  
 Nexus needs a working **Android System WebView** (or Chrome as WebView provider). Keep it updated through Play Store or your device's app store. Several features need a fairly recent WebView, see [Compatibility](#compatibility).
- 
-> Google is rolling out *developer verification* for sideloaded apps on certified Android devices, with a worldwide rollout planned from January 2027. A self-signed APK like this one may need the "advanced flow" or `adb install` on such devices. Details in [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
  
 ---
  
