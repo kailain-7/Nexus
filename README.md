@@ -20,12 +20,7 @@ Installed size is about 100 KB. Built for low storage, low RAM and low data.
 Peter Lowe's list once, shows "ready", and blocks ad requests, redirects, overlays and YouTube ads.
 
 ## /wired
-Lain chat, `draw`, `math`, `guess`, `chess` (you are black against Stockfish), and a hidden `ssh`:
-a fake break-in with a kernel-crash log printed line by line, then a real-looking ssh password prompt
-(5 digits, wrong guesses say how many numbers are unmatched). Inside is a small simulated Linux shell
-(`ls cd pwd cat whoami id uname curl clear exit`). The attack tries to stop sshd, and after 10 commands the
-whole app closes (wiping its data), even after you find the one good picture. A low humming drone (generated in the page, no download) lives in the fake `~/sound` folder: `aplay hum.wav`, `killall aplay`. Everything in it is a harmless
-game in the page, not a real hack.
+Lain chat, `draw`, `math`, `guess`, `chess` (you are black against Stockfish)
 
 ## /navi
 Hidden command. Opens a tiny 8086 emulator (about 2.5 KB of JavaScript, in `navi/emu.js`) running the
