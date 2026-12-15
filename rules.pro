@@ -1,0 +1,11 @@
+-dontwarn
+-dontnote
+-keep public class min.browser.M { public protected *; }
+-keep public class min.browser.W { public protected *; }
+-keepattributes *Annotation*
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-optimizationpasses 5
+-allowaccessmodification
+-repackageclasses ''
+-overloadaggressively
+-mergeinterfaces
