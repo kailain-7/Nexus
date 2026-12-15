@@ -12,7 +12,7 @@ It is controlled by `/commands` typed in the address bar, it keeps no history, a
 | Permissions | `INTERNET` only |
 | Built for | low storage, low RAM, low data |
  
-> **there are hidden easter eggs for fun and this add more size to the browser**
+> ⚠️ Hobby project, provided as is. Some features send data to third-party services, the wipe on close is best-effort, Don't use it for banking or sensitive accounts
  
 ---
  
@@ -29,7 +29,6 @@ sha256sum MiniBrowser-Nexus-2_11.apk
 ```
  
 Nexus needs a working **Android System WebView** (or Chrome as WebView provider). Keep it updated through Play Store or your device's app store. Several features need a fairly recent WebView, see [Compatibility](#compatibility).
-
  
 ---
  
